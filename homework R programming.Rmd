@@ -1,0 +1,524 @@
+```{r}
+name<-"hello"
+print(name)
+```
+
+```{r}
+num1<-3
+num2<-4
+print(num1+num2)
+```
+
+```{r}
+is_raining<-TRUE
+print(class(is_raining))
+```
+
+```{r}
+fav_number<-readline('Enter your favorite number:')
+
+print(fav_number)
+```
+
+```{r}
+num <- as.integer("100")
+print(num)
+print(class(num))
+
+```
+
+```{r}
+price <- 9.99
+print(as.integer(price))
+```
+
+```{r}
+text <- "Bonjour
+Comment tu vas?"
+print(text)
+```
+
+```{r}
+cat(rep("Hello ", 5))
+```
+
+```{r}
+message <- paste("Ephraim's score is", 95)
+print(message)
+```
+
+```{r}
+print(grepl("apple", "I have an apple and a banana"))
+```
+
+```{r}
+area <- 3.14 * 8^2
+print(area)
+```
+
+```{r}
+print(22 %% 2 == 0)
+```
+
+```{r}
+x <- 12
+x <- x + 8
+print(x)
+```
+
+```{r}
+print(8> 2)
+print(8 <= 2)
+```
+
+```{r}
+age <- 21
+print(age >= 18 & age <= 25)
+```
+
+```{r}
+char <- "y"
+print(char == "y" | char == "n")
+
+```
+
+```{r}
+is_logged_in <- TRUE
+print(!is_logged_in)
+
+```
+
+```{r}
+list_a <- c(1,2,3)
+list_b <- c(1,2,3)
+print(identical(list_a, list_b))
+
+```
+
+```{r}
+print(5 %in% c(1,2,3,4,5))
+
+```
+
+```{r}
+value <- NULL
+print(is.null(value))
+```
+
+```{r}
+num <- 5
+if (num > 0) {
+  print("Positive")
+}
+
+```
+
+```{r}
+if (num %% 2 == 0) {
+  print("Even")
+} else {
+  print("Odd")
+}
+
+```
+
+```{r}
+grade <- 75
+if (grade < 50) {
+  print("F")
+} else if (grade < 70) {
+  print("C")
+} else if (grade < 90) {
+  print("B")
+} else {
+  print("A")
+}
+```
+
+```{r}
+fruits <- c("apple", "banana", "cherry")
+for (f in fruits) {
+  print(f)
+}
+
+```
+
+```{r}
+sum <- 0
+for (i in 1:10) {
+  sum <- sum + i
+}
+print(sum)
+
+```
+
+```{r}
+i <- 5
+while (i >= 1) {
+  print(i)
+  i <- i - 1
+}
+
+```
+
+```{r}
+
+```
+
+```{r}
+repeat {
+  user_input <- readline("Type stop to end: ")
+  if (user_input == "stop") break
+}
+```
+
+```{r}
+for (i in 1:4) {
+  for (j in 1:4) {
+    cat("# ")
+  }
+  cat("\n")
+}
+```
+
+```{r}
+for (i in 1:10) {
+  if (i == 5) break
+  print(i)
+}
+
+```
+
+```{r}
+for (i in 1:10) {
+  if (i == 5) next
+  print(i)
+}
+```
+
+```{r}
+greet <- function() {
+  print("Hello, there!")
+}
+```
+
+```{r}
+multiply <- function(a, b) {
+  return(a * b)
+}
+
+```
+
+```{r}
+describe_pet <- function(pet_name, animal_type="dog") {
+  print(paste("I have a", animal_type, "named", pet_name))
+}
+```
+
+```{r}
+get_max <- function(numbers) {
+  return(max(numbers))
+}
+
+```
+
+```{r}
+test <- function() {
+  x <- 10
+}
+```
+
+```{r}
+global_var <- 100
+show_global <- function() {
+  print(global_var)
+}
+```
+
+```{r}
+square <- function(x) x^2
+
+```
+
+```{r}
+nums <- c(2,4,6,8,10,12)
+even <- nums[nums %% 2 == 0]
+print(even)
+```
+
+```{r}
+celsius <- c(5,15,25)
+fahrenheit <- celsius * 9/5 + 32
+print(fahrenheit)
+
+```
+
+```{r}
+countdown <- function(n) {
+  if (n == 0) return()
+  print(n)
+  countdown(n-1)
+}
+```
+
+```{r}
+colors <- c("blue", "green", "red")
+print(colors[2]) 
+
+```
+
+```{r}
+colors <- c(colors, "purple")
+print(colors)
+```
+
+```{r}
+months_tuple <- c("Jan", "Feb", "Mar", "Apr")
+print(months_tuple)
+```
+
+```{r}
+student <- list(name = "Affi", age = 33, courses = c("Math", "Stats"))
+print(student)
+```
+
+```{r}
+print(student$age)
+```
+
+```{r}
+student$year <- 2
+print(student)
+```
+
+```{r}
+my_set <- unique(c(1, 8, 9, 3, 9, 4, 1))
+print(my_set)
+```
+
+```{r}
+colors <- colors[colors != "green"]
+print(colors)
+```
+
+```{r}
+print(names(student))
+```
+
+```{r}
+set1 <- c(1, 2, 3)
+set2 <- c(2, 3, 4)
+print(intersect(set1, set2))
+```
+
+```{r}
+arr_1d <- c(1, 2, 3, 4, 5)
+print(arr_1d)
+```
+
+```{r}
+zero_matrix <- matrix(0, nrow = 3, ncol = 3)
+print(zero_matrix)
+```
+
+```{r}
+df <- data.frame(Name = c('Alice', 'Bob'), Age = c(56, 85))
+print(df)
+```
+
+```{r}
+data(iris)
+my_iris <- iris
+```
+
+```{r}
+head(my_iris, 5)
+```
+
+```{r}
+str(my_iris)
+```
+
+```{r}
+plot(c(1, 4, 2, 5), type = "l")
+```
+
+```{r}
+plot(my_iris$Sepal.Length, my_iris$Sepal.Width)
+```
+
+```{r}
+X <- my_iris[, -5] 
+y <- my_iris[, 5]  
+```
+
+```{r}
+set.seed(42) 
+sample_size <- floor(0.8 * nrow(my_iris))
+train_indices <- sample(seq_len(nrow(my_iris)), size = sample_size)
+
+X_train <- X[train_indices, ] 
+y_train <- y[train_indices]  
+X_test <- X[-train_indices, ]
+y_test <- y[-train_indices]
+```
+
+```{r}
+arr <- c(6, 7, 8, 9, 10)
+print(arr)
+```
+
+```{r}
+zeros_arr <- matrix(0, nrow=3, ncol=4)
+print(zeros_arr)
+```
+
+```{r}
+ones_arr <- matrix(1, nrow=5, ncol=5)
+print(ones_arr)
+```
+
+```{python}
+seq_arr <- seq(0, 1, length.out=10)
+print(seq_arr)
+```
+
+```{r}
+rand_arr <- matrix(rnorm(16, mean=1, sd=2), nrow=4, ncol=4)
+print(rand_arr)
+```
+
+```{r}
+arr_2d <- matrix(1:20, nrow=4, ncol=5)
+print(dim(arr_2d))
+```
+
+```{r}
+arr_idx <- c(15, 25, 35, 45, 55)
+print(arr_idx[4])
+```
+
+```{r}
+arr_slice <- seq(20, 60, by=10)
+print(arr_slice[3:5])
+```
+
+```{r}
+arr_bool <- c(2, 3, 4, 5, 6, 7)
+print(arr_bool[arr_bool > 4])
+```
+
+```{r}
+a <- c(2, 3, 4)
+b <- c(5, 6, 7)
+print(a + b)
+```
+
+```{r}
+s <- c('Alice', 'Bob', 'Charlie')
+print(s)
+```
+
+```{r}
+# 2. DataFrame from Dict
+people_df <- data.frame(Name = c('Anna', 'Bob', 'Charlie'), Age = c(28, 35, 40))
+print(people_df)
+```
+
+```{r}
+# 3. Column Selection
+print(people_df$Age)
+```
+
+```{r}
+# 4. View Data
+head(people_df, 3)
+```
+
+```{r}
+# 5. Basic Info
+str(people_df)
+```
+
+```{r}
+# 6. Filter Rows (Age > 25)
+print(subset(people_df, Age > 30))
+```
+
+```{r}
+# 7. Add Column
+people_df$City <- c('London', 'New York', 'Berlin')
+print(people_df)
+```
+
+```{r}
+# 8. Descriptive Stats
+summary(people_df$Age)
+```
+
+```{r}
+# 9. Handle Missing Data
+missing_df <- data.frame(A = c(2, 3, NA))
+missing_df$A[is.na(missing_df$A)] <- 1
+print(missing_df)
+```
+
+```{r}
+# 10. Read from CSV 
+ my_data <- read.csv('data/ex1data1.txt',header=F)
+my_data
+```
+
+```{r}
+# 1. Simple Plot
+plot(c(2, 3, 4, 5), type="l")
+```
+
+```{r}
+# 2. Add Labels
+plot(c(2, 5, 3, 6), type="l", main="My First Plot", xlab="X", ylab="Y")
+```
+
+```{r}
+#scartter plot
+plot(c(2, 3, 4, 5, 6), c(3, 5, 2, 6, 4))
+```
+
+```{r}
+#Bar Chart
+barplot(c(6, 8, 4), names.arg=c('A', 'B', 'C'))
+```
+
+```{r}
+# Histogram
+hist(rnorm(800))
+```
+
+```{r}
+# 6. Figure with Subplots (1 row, 2 columns)
+par(mfrow=c(1, 2))
+plot(1:12, type="l")
+barplot(2:6)
+par(mfrow=c(1, 1)) 
+```
+
+```{r}
+plot(c(2, 3, 4, 5), type="l", col="red", lty=3)
+```
+
+```{r}
+plot(c(2, 3, 4), type="l", col="blue", ylim=c(0,5), ylab="")
+lines(c(4, 3, 2), col="red")
+legend("topright", legend=c("Line 1", "Line 2"), col=c("blue", "red"), lty=1)
+```
+
+```{r}
+plot(1:12, xlim=c(0, 12), ylim=c(-6, 6))
+```
+
+```{r}
+png('my_plot.png')
+plot(1:12)
+dev.off()
+```
+
